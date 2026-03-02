@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speed Calculator</title>
+</head>
+<body>
+    <div>
+        <div class="row">
+            <div class="col"></div>
+            <div class="col">
+                 <h1>Speed Calculator</h1>
+        <input type="number" id="distance" placeholder="Enter the Distance">
+        <br> <br>
+        <input type="number" id="time" placeholder="Enter the time">
+        <br><br>
+         <div id="result"></div>
+        <button onclick="calculate()">Calculate Speed </button>
+       
+            </div>
+            <div class="col"></div>
+        </div>
+       
+    </div>
+    <script>
+        function calculate(){
+            let Distance = document.getElementById("distance").value
+            let Time = document.getElementById('time').value
+
+            if(Distance!==0 && Time!==0){
+                speed=Distance/Time
+                console.log(speed);
+                result.innerHTML=('The Speed is:',speed)
+                
+            }
+        }
+    </script>
+</body>
+</html>
